@@ -30,12 +30,3 @@ python main_ordered_PPO.py
 ```
 
 Each script trains one agent, evaluates it using greedy actions, and saves the weights and plots in `save_folder/`. The ordered scripts run route discovery before training. The board and reward rules live in `environment.py`.
-
-## One run on this layout
-
-| Agent | First successful training episode | Training stopped | Successful evaluation episodes |
-|---|---:|---:|---:|
-| DQN | 110 | 300 | 100 of 100 |
-| PPO | 5 | 150 | 50 of 50 |
-
-Both standard agents used seed `6` and took the shortest route in every evaluation episode. This is a single run per agent. DQN records each rollout as an episode, while PPO gathers eight rollouts per training iteration, so the episode counts use different units.
